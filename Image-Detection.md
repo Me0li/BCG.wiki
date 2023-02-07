@@ -1,4 +1,4 @@
-## YOLO, Pytorch and Python
+YOLO, Pytorch and Python
 
 ### Zu erkennende Dinge:
 * Hindernisse
