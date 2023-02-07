@@ -1,6 +1,9 @@
 YOLO, Pytorch and Python
 
-### Zu erkennende Dinge:
+### Zu erkennende Dinge
 * Hindernisse
 * Coins
+
+### Nötige Schritte
+* 
 
