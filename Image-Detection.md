@@ -5,5 +5,9 @@ YOLO, Pytorch and Python
 * Coins
 
 ### Nötige Schritte
-* 
+* Load Model
+* Make Detections
+* Real Time Detections
+* Train from Scratch
+* Load Model 
 
