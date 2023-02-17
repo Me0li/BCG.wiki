@@ -1,0 +1,1 @@
+Endless Runner oder Infinite Runner ist ein Subgenre des Plattformspiels, bei dem der Spielercharakter unendlich lange läuft und dabei Hindernissen ausweicht. Das Ziel des Spielers ist es, eine hohe Punktzahl zu erreichen, indem er so lange wie möglich überlebt.

@@ -1,1 +1,0 @@
-Allgemeine Informationen zum Spiel: Temple Runner
