@@ -2,7 +2,7 @@ Willkommen im BCG Wiki!
 
 Dieses Wiki dient zur Dokumentation des Projektes und verfügt über die folgenden Unterpunkte:
 
-# [Einleitung](https://github.com/Me0li/BCG/wiki/Einleitung)
+## [Einleitung](https://github.com/Me0li/BCG/wiki/Einleitung)
 
 * ### [Motivation](https://github.com/Me0li/BCG/wiki/Motivation)
 
@@ -12,12 +12,12 @@ Dieses Wiki dient zur Dokumentation des Projektes und verfügt über die folgend
 
 * ### [Ziel des Projekts](https://github.com/Me0li/BCG/wiki/Ziel-des-Projekts)
 
-# [Herangehensweise](https://github.com/Me0li/BCG/wiki/Herangehensweise)
+## [Herangehensweise](https://github.com/Me0li/BCG/wiki/Herangehensweise)
 * ### [Architekturen](https://github.com/Me0li/BCG/wiki/Architekturen)
 * ### [Testphase](https://github.com/Me0li/BCG/wiki/Testphase)
 * ### [Entwicklungsprozess](https://github.com/Me0li/BCG/wiki/Entwicklungsprozess)
 * ### [Versuche](https://github.com/Me0li/BCG/wiki/Versuche)
 
-# [Fazit](https://github.com/Me0li/BCG/wiki/Fazit)
+## [Fazit](https://github.com/Me0li/BCG/wiki/Fazit)
 
 
