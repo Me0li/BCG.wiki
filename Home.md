@@ -8,7 +8,7 @@ Dieses Wiki dient zur Dokumentation des Projektes und verfügt über die folgend
 
 * ### [Allgemeine Informationen zum Spielegenre "Endless Runner"](https://github.com/Me0li/BCG/wiki/Allgemeine-Informationen-zum-Spielegenre-"Endless-Runner")
 
-* ### [Scenario Temple Runner innerhalb der Unreal Engine](https://github.com/Me0li/BCG/wiki/Scenario---Temple-Runner-innerhalb-der-Unreal-Engine)
+* ### [Szenario Endless Runner innerhalb der Unreal Engine](https://github.com/Me0li/BCG/wiki/Scenario---Temple-Runner-innerhalb-der-Unreal-Engine)
 
 * ### [Ziel des Projekts](https://github.com/Me0li/BCG/wiki/Ziel-des-Projekts)
 
