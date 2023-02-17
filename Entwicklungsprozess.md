@@ -1,0 +1,1 @@
+(Wie sieht die tatsächliche Entwicklung mit den vorher getesteten Architekturen aus?)
