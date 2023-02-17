@@ -12,4 +12,6 @@ Dieses Wiki dient zur Dokumentation des Projektes und verfügt über die folgend
 
 * ### [Ziel des Projekts](https://github.com/Me0li/BCG/wiki/Ziel-des-Projekts)
 
+# [Herangehensweise](https://github.com/Me0li/BCG/wiki/Herangehensweise)
+
 
