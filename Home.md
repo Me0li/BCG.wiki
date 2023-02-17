@@ -5,3 +5,7 @@ Dieses Wiki dient zur Dokumentation des Projektes und verfügt über die folgend
 ### [Einleitung](https://github.com/Me0li/BCG/wiki/Einleitung)
 
 ### [Motivation](https://github.com/Me0li/BCG/wiki/Motivation)
+
+### [Allgemeine Informationen zum Spiel: Temple Runner](https://github.com/Me0li/BCG/wiki/Allgemeine-Informationen-zum-Spiel:-Temple-Runner)
+
+### [Scenario Temple Runner innerhalb der Unreal Engine](https://github.com/Me0li/BCG/wiki/Scenario---Temple-Runner-innerhalb-der-Unreal-Engine)
