@@ -1,0 +1,1 @@
+(Welche Architekturen wurden getestet und was waren die Ergebnisse?)
