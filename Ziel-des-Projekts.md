@@ -1,0 +1,1 @@
+(Was soll letztendlich das optimale Ergebnis sein?) Der Agent soll dazu fähig sein, mindestens 5min zu überleben und dabei Münzen zu sammeln.
